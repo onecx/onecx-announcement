@@ -7,9 +7,9 @@ dependencies:
   version: 1.13.0-rc.9
 - name: onecx-announcement-bff
   repository: oci://ghcr.io/onecx/charts
-  version: 1.13.0-rc.8
+  version: 1.13.0-rc.9
 - name: onecx-announcement-ui
   repository: oci://ghcr.io/onecx/charts
   version: 1.13.0-rc.4
-digest: sha256:055a7da2a8a0332241152ad23ae09af481d5da9591bfea1c89776678aad6cdbd
-generated: "2026-12-03T17:00:03.146673084Z"
+digest: sha256:7ece395e49535e1300a3629785ed99bdefc8351fe1e8cd3c3fc479e358b2537e
+generated: "2026-12-03T17:02:27.717371636Z"
