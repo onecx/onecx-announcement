@@ -4,12 +4,12 @@ dependencies:
   version: 0.4.0
 - name: onecx-announcement-svc
   repository: oci://ghcr.io/onecx/charts
-  version: 1.13.0-rc.9
+  version: 1.13.0-rc.11
 - name: onecx-announcement-bff
   repository: oci://ghcr.io/onecx/charts
   version: 1.13.0-rc.11
 - name: onecx-announcement-ui
   repository: oci://ghcr.io/onecx/charts
   version: 1.13.0-rc.5
-digest: sha256:63ea46fee1180cecf8d7d9619d87da4c41b62d13f6c77a9bc2548e85d821ef29
-generated: "2026-12-10T06:17:58.494177832Z"
+digest: sha256:b89b68b35768ca36985cc886c8b21b14ef747fde65eace84a7d51caed454ad2a
+generated: "2026-12-10T06:18:27.666024712Z"
