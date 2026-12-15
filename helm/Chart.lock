@@ -10,6 +10,6 @@ dependencies:
   version: 1.13.0-rc.12
 - name: onecx-announcement-ui
   repository: oci://ghcr.io/onecx/charts
-  version: 1.13.0-rc.5
-digest: sha256:7826e76355ad89f3dba313d97cb6437a6347429c1b3a1010dc62a274ae12ff6d
-generated: "2026-12-11T15:34:27.213107305Z"
+  version: 1.13.0-rc.6
+digest: sha256:ffc7d80a8b993cf3fd1dcdf6e651553e2d0a5dc98208b04d12b4bd65abe787d6
+generated: "2026-12-15T06:18:00.498071321Z"
